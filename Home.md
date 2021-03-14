@@ -12,3 +12,5 @@ How does the functional paradigm improve over the procedural paradigm?
 3. Explain the concept of “abstraction barriers”.
 
 ## Part 2: Fun with TypeScript
+
+## Part 3: A Fistful of Monads
